@@ -1,0 +1,625 @@
+benchmark_date: 2026-12-10 12:46:22
+
+import_duration: 204.9
+import_avg: 68144.0
+import_rps: 0.0
+import_date: 2026-12-10 12:46:22
+import_start: 1796906782123
+import_end: 1796906987046
+import_count: 3
+import_percentError: 0.00
+import_error: 0
+import_generatedocumentsusingthreads_name: "Generate 100000 documents using 12 threads"
+import_generatedocumentsusingthreads_avg: 22978.0
+import_massimportwiththreads_name: "Mass import with 12 threads"
+import_massimportwiththreads_avg: 82936.0
+import_waitforasync_name: "Wait For Async"
+import_waitforasync_avg: 98518.0
+
+move_avg: 51223.0
+move_rps: 0.0
+move_user: 1
+move_date: 2026-12-10 12:50:00
+move_start: 1796907000603
+move_end: 1796907205964
+move_duration: 205.4
+move_count: 4
+move_percentError: 0.00
+move_error: 0
+move_createfolderasadmin_name: "Create Folder as admin"
+move_createfolderasadmin_avg: 42.0
+move_createfolderasadmin_std: 0
+move_createfolderasadmin_rps: 0.0
+move_createfolderasadmin_end: 1796907001225
+move_movedefaultdomainworkspacesbenchgatlingimporttodefaultdomainworkspacesbenchgatlingmove_name: "Move /default-domain/workspaces/Bench_Gatling/import to /default-domain/workspaces/Bench_Gatling/move"
+move_movedefaultdomainworkspacesbenchgatlingimporttodefaultdomainworkspacesbenchgatlingmove_avg: 89.0
+move_movedefaultdomainworkspacesbenchgatlingimporttodefaultdomainworkspacesbenchgatlingmove_std: 0
+move_movedefaultdomainworkspacesbenchgatlingimporttodefaultdomainworkspacesbenchgatlingmove_rps: 0.0
+move_movedefaultdomainworkspacesbenchgatlingimporttodefaultdomainworkspacesbenchgatlingmove_end: 1796907001317
+move_checkifdocumentexists_name: "Check if document exists"
+move_checkifdocumentexists_avg: 116.0
+move_checkifdocumentexists_std: 0
+move_checkifdocumentexists_rps: 0.0
+move_checkifdocumentexists_end: 1796907001168
+move_waitforasync_name: "Wait For Async"
+move_waitforasync_avg: 204645.0
+move_waitforasync_std: 0
+move_waitforasync_rps: 0.0
+move_waitforasync_end: 1796907205964
+
+bulk_duration: 364.5
+bulk_avg: 121383.7
+bulk_rps: 0.0
+bulk_date: 2026-12-10 12:54:49
+bulk_start: 1796907289295
+bulk_end: 1796907653841
+bulk_count: 3
+bulk_percentError: 0.00
+bulk_error: 0
+bulk_updatedocuments_name: "Update documents"
+bulk_updatedocuments_avg: 128.0
+bulk_waitforasync_name: "Wait For Async"
+bulk_waitforasync_avg: 4823.0
+bulk_waitforactiontobecompleted_name: "Wait for action to be completed"
+bulk_waitforactiontobecompleted_avg: 359200.0
+
+mbulk_avg: 173.4
+mbulk_rps: 181.7
+mbulk_std: 109
+mbulk_min: 7
+mbulk_p50: 152
+mbulk_p95: 338
+mbulk_max: 523
+mbulk_user: 32
+mbulk_date: 2026-12-10 13:03:40
+mbulk_start: 1796907820461
+mbulk_end: 1796908002834
+mbulk_duration: 182.4
+mbulk_count: 33132
+mbulk_percentError: 0.00
+mbulk_error: 0
+mbulk_updatedocuments_name: "Update documents"
+mbulk_updatedocuments_avg: 71.6
+mbulk_updatedocuments_std: 32
+mbulk_updatedocuments_min: 7
+mbulk_updatedocuments_p50: 67
+mbulk_updatedocuments_p95: 129
+mbulk_updatedocuments_max: 219
+mbulk_updatedocuments_rps: 90.8
+mbulk_waitforactiontobecompleted_name: "Wait for action to be completed"
+mbulk_waitforactiontobecompleted_avg: 275.2
+mbulk_waitforactiontobecompleted_std: 47
+mbulk_waitforactiontobecompleted_min: 7
+mbulk_waitforactiontobecompleted_p50: 270
+mbulk_waitforactiontobecompleted_p95: 359
+mbulk_waitforactiontobecompleted_max: 523
+mbulk_waitforactiontobecompleted_rps: 90.8
+
+exportcsv_duration: 62.3
+exportcsv_avg: 30935.0
+exportcsv_rps: 0.0
+exportcsv_date: 2026-12-10 12:53:34
+exportcsv_start: 1796907214080
+exportcsv_end: 1796907276384
+exportcsv_count: 2
+exportcsv_percentError: 0.00
+exportcsv_error: 0
+exportcsv_exportdocumentsincsvfile_name: "Export documents in CSV file"
+exportcsv_exportdocumentsincsvfile_avg: 154.0
+exportcsv_exportdocumentsincsvfile_end: 1796907214616
+exportcsv_waitforactiontobecompleted_name: "Wait for action to be completed"
+exportcsv_waitforactiontobecompleted_avg: 61716.0
+exportcsv_waitforactiontobecompleted_end: 1796907276384
+
+create_avg: 26.1
+create_rps: 1159.4
+create_std: 6
+create_min: 11
+create_p50: 25
+create_p95: 36
+create_max: 149
+create_user: 32
+create_date: 2026-12-10 13:01:27
+create_start: 1796907687192
+create_end: 1796907765113
+create_duration: 77.9
+create_count: 90341
+create_percentError: 0.00
+create_error: 0
+create_createfile_name: "Create File"
+create_createfile_avg: 26.1
+create_createfile_std: 6
+create_createfile_min: 11
+create_createfile_p50: 25
+create_createfile_p95: 36
+create_createfile_max: 149
+create_createfile_rps: 1159.4
+
+createasync_avg: 27761.0
+createasync_duration: 28.1
+createasync_count: 1
+createasync_percentError: 0.00
+createasync_error: 0
+createasync_end: 1796907807496
+
+setpref_avg: 
+setpref_rps: 
+setpref_std: 
+setpref_min: 
+setpref_p50: 
+setpref_p95: 
+setpref_max: 
+setpref_user: 
+setpref_date: 
+setpref_start: 
+setpref_end: 
+setpref_duration: 
+setpref_count: 
+setpref_percentError: 
+setpref_error: 
+
+nav_avg: 10.5
+nav_rps: 4215.4
+nav_std: 2
+nav_min: 2
+nav_p50: 10
+nav_p95: 14
+nav_max: 161
+nav_user: 48
+nav_date: 2026-12-10 13:10:52
+nav_start: 1796908252665
+nav_end: 1796908434963
+nav_duration: 182.3
+nav_count: 768467
+nav_percentError: 0.00
+nav_error: 0
+nav_getdocumentfolder_name: "Get document folder"
+nav_getdocumentfolder_avg: 9.1
+nav_getdocumentfolder_std: 2
+nav_getdocumentfolder_min: 2
+nav_getdocumentfolder_p50: 9
+nav_getdocumentfolder_p95: 12
+nav_getdocumentfolder_max: 112
+nav_getdocumentfolder_rps: 421.6
+nav_getdocumentdconly_name: "Get document dc only"
+nav_getdocumentdconly_avg: 10.2
+nav_getdocumentdconly_std: 2
+nav_getdocumentdconly_min: 3
+nav_getdocumentdconly_p50: 10
+nav_getdocumentdconly_p95: 13
+nav_getdocumentdconly_max: 129
+nav_getdocumentdconly_rps: 421.7
+nav_getdocument_name: "Get document"
+nav_getdocument_avg: 10.3
+nav_getdocument_std: 2
+nav_getdocument_min: 3
+nav_getdocument_p50: 10
+nav_getdocument_p95: 13
+nav_getdocument_max: 160
+nav_getdocument_rps: 1268.0
+nav_getdocumentwithacl_name: "Get document with acl"
+nav_getdocumentwithacl_avg: 10.4
+nav_getdocumentwithacl_std: 2
+nav_getdocumentwithacl_min: 3
+nav_getdocumentwithacl_p50: 10
+nav_getdocumentwithacl_p95: 13
+nav_getdocumentwithacl_max: 119
+nav_getdocumentwithacl_rps: 421.7
+nav_getdocumentwithversionlabel_name: "Get document with versionLabel"
+nav_getdocumentwithversionlabel_avg: 10.4
+nav_getdocumentwithversionlabel_std: 2
+nav_getdocumentwithversionlabel_min: 4
+nav_getdocumentwithversionlabel_p50: 10
+nav_getdocumentwithversionlabel_p95: 13
+nav_getdocumentwithversionlabel_max: 141
+nav_getdocumentwithversionlabel_rps: 209.5
+nav_getdocumentwiththumbnail_name: "Get document with thumbnail"
+nav_getdocumentwiththumbnail_avg: 10.4
+nav_getdocumentwiththumbnail_std: 2
+nav_getdocumentwiththumbnail_min: 3
+nav_getdocumentwiththumbnail_p50: 10
+nav_getdocumentwiththumbnail_p95: 13
+nav_getdocumentwiththumbnail_max: 160
+nav_getdocumentwiththumbnail_rps: 419.8
+nav_getdocumentwithproperties_name: "Get document with properties"
+nav_getdocumentwithproperties_avg: 10.8
+nav_getdocumentwithproperties_std: 2
+nav_getdocumentwithproperties_min: 4
+nav_getdocumentwithproperties_p50: 11
+nav_getdocumentwithproperties_p95: 14
+nav_getdocumentwithproperties_max: 130
+nav_getdocumentwithproperties_rps: 421.6
+nav_getdocumentwithbreadcrumb_name: "Get document with breadcrumb"
+nav_getdocumentwithbreadcrumb_avg: 11.5
+nav_getdocumentwithbreadcrumb_std: 2
+nav_getdocumentwithbreadcrumb_min: 3
+nav_getdocumentwithbreadcrumb_p50: 11
+nav_getdocumentwithbreadcrumb_p95: 15
+nav_getdocumentwithbreadcrumb_max: 161
+nav_getdocumentwithbreadcrumb_rps: 420.6
+nav_getdocumentwithlock_name: "Get document with lock"
+nav_getdocumentwithlock_avg: 13.1
+nav_getdocumentwithlock_std: 2
+nav_getdocumentwithlock_min: 5
+nav_getdocumentwithlock_p50: 13
+nav_getdocumentwithlock_p95: 16
+nav_getdocumentwithlock_max: 161
+nav_getdocumentwithlock_rps: 211.0
+
+navjsf_avg: 
+navjsf_rps: 
+navjsf_std: 
+navjsf_min: 
+navjsf_p50: 
+navjsf_p95: 
+navjsf_max: 
+navjsf_user: 
+navjsf_date: 
+navjsf_start: 
+navjsf_end: 
+navjsf_duration: 
+navjsf_count: 
+navjsf_percentError: 
+navjsf_error: 
+
+search_avg: 50.7
+search_rps: 930.0
+search_std: 23
+search_min: 11
+search_p50: 49
+search_p95: 65
+search_max: 1531
+search_user: 48
+search_date: 2026-12-10 13:14:10
+search_start: 1796908450754
+search_end: 1796908633097
+search_duration: 182.3
+search_count: 169583
+search_percentError: 0.00
+search_error: 0
+search_searchfolderssorted_name: "Search folders sorted"
+search_searchfolderssorted_avg: 46.5
+search_searchfolderssorted_std: 20
+search_searchfolderssorted_min: 11
+search_searchfolderssorted_p50: 45
+search_searchfolderssorted_p95: 57
+search_searchfolderssorted_max: 831
+search_searchfolderssorted_rps: 92.6
+search_searchonpath_name: "Search on path"
+search_searchonpath_avg: 48.1
+search_searchonpath_std: 18
+search_searchonpath_min: 12
+search_searchonpath_p50: 46
+search_searchonpath_p95: 59
+search_searchonpath_max: 780
+search_searchonpath_rps: 92.5
+search_searchfulltext_name: "Search fulltext"
+search_searchfulltext_avg: 49.5
+search_searchfulltext_std: 20
+search_searchfulltext_min: 12
+search_searchfulltext_p50: 48
+search_searchfulltext_p95: 60
+search_searchfulltext_max: 792
+search_searchfulltext_rps: 557.4
+search_searchall_name: "Search All"
+search_searchall_avg: 53.4
+search_searchall_std: 21
+search_searchall_min: 16
+search_searchall_p50: 52
+search_searchall_p95: 65
+search_searchall_max: 880
+search_searchall_rps: 93.8
+search_searchallsorted_name: "Search All sorted"
+search_searchallsorted_avg: 61.9
+search_searchallsorted_std: 41
+search_searchallsorted_min: 20
+search_searchallsorted_p50: 59
+search_searchallsorted_p95: 74
+search_searchallsorted_max: 1531
+search_searchallsorted_rps: 93.6
+
+
+bench_avg: 13.8
+bench_rps: 88.1
+bench_std: 46
+bench_min: 4
+bench_p50: 8
+bench_p95: 46
+bench_max: 2053
+bench_user: 85
+bench_date: 2026-12-10 13:17:28
+bench_start: 1796908648414
+bench_end: 1796908830498
+bench_duration: 182.1
+bench_count: 16043
+bench_percentError: 0.00
+bench_error: 0
+bench_getdocumentfolder_name: "Get document folder"
+bench_getdocumentfolder_avg: 7.6
+bench_getdocumentfolder_std: 26
+bench_getdocumentfolder_min: 4
+bench_getdocumentfolder_p50: 6
+bench_getdocumentfolder_p95: 8
+bench_getdocumentfolder_max: 916
+bench_getdocumentfolder_rps: 8.2
+bench_getdocumentwithversionlabel_name: "Get document with versionLabel"
+bench_getdocumentwithversionlabel_avg: 8.2
+bench_getdocumentwithversionlabel_std: 5
+bench_getdocumentwithversionlabel_min: 5
+bench_getdocumentwithversionlabel_p50: 8
+bench_getdocumentwithversionlabel_p95: 10
+bench_getdocumentwithversionlabel_max: 109
+bench_getdocumentwithversionlabel_rps: 4.1
+bench_getdocumentdconly_name: "Get document dc only"
+bench_getdocumentdconly_avg: 8.6
+bench_getdocumentdconly_std: 28
+bench_getdocumentdconly_min: 5
+bench_getdocumentdconly_p50: 8
+bench_getdocumentdconly_p95: 9
+bench_getdocumentdconly_max: 1098
+bench_getdocumentdconly_rps: 8.0
+bench_getdocumentwithproperties_name: "Get document with properties"
+bench_getdocumentwithproperties_avg: 8.9
+bench_getdocumentwithproperties_std: 11
+bench_getdocumentwithproperties_min: 5
+bench_getdocumentwithproperties_p50: 8
+bench_getdocumentwithproperties_p95: 10
+bench_getdocumentwithproperties_max: 268
+bench_getdocumentwithproperties_rps: 8.0
+bench_getdocument_name: "Get document"
+bench_getdocument_avg: 10.3
+bench_getdocument_std: 52
+bench_getdocument_min: 4
+bench_getdocument_p50: 8
+bench_getdocument_p95: 9
+bench_getdocument_max: 1800
+bench_getdocument_rps: 23.4
+bench_getdocumentwithacl_name: "Get document with acl"
+bench_getdocumentwithacl_avg: 11.2
+bench_getdocumentwithacl_std: 64
+bench_getdocumentwithacl_min: 5
+bench_getdocumentwithacl_p50: 8
+bench_getdocumentwithacl_p95: 10
+bench_getdocumentwithacl_max: 1814
+bench_getdocumentwithacl_rps: 8.2
+bench_getdocumentwiththumbnail_name: "Get document with thumbnail"
+bench_getdocumentwiththumbnail_avg: 11.3
+bench_getdocumentwiththumbnail_std: 64
+bench_getdocumentwiththumbnail_min: 4
+bench_getdocumentwiththumbnail_p50: 8
+bench_getdocumentwiththumbnail_p95: 10
+bench_getdocumentwiththumbnail_max: 1620
+bench_getdocumentwiththumbnail_rps: 7.6
+bench_getdocumentwithbreadcrumb_name: "Get document with breadcrumb"
+bench_getdocumentwithbreadcrumb_avg: 11.3
+bench_getdocumentwithbreadcrumb_std: 43
+bench_getdocumentwithbreadcrumb_min: 5
+bench_getdocumentwithbreadcrumb_p50: 9
+bench_getdocumentwithbreadcrumb_p95: 11
+bench_getdocumentwithbreadcrumb_max: 1013
+bench_getdocumentwithbreadcrumb_rps: 7.7
+bench_getdocumentwithlock_name: "Get document with lock"
+bench_getdocumentwithlock_avg: 12.5
+bench_getdocumentwithlock_std: 17
+bench_getdocumentwithlock_min: 8
+bench_getdocumentwithlock_p50: 11
+bench_getdocumentwithlock_p95: 14
+bench_getdocumentwithlock_max: 346
+bench_getdocumentwithlock_rps: 3.9
+bench_updatefile_name: "Update File"
+bench_updatefile_avg: 47.5
+bench_updatefile_std: 50
+bench_updatefile_min: 20
+bench_updatefile_p50: 46
+bench_updatefile_p95: 54
+bench_updatefile_max: 2053
+bench_updatefile_rps: 8.9
+
+update_avg: 56.7
+update_rps: 548.7
+update_std: 10
+update_min: 18
+update_p50: 56
+update_p95: 72
+update_max: 461
+update_user: 32
+update_date: 2026-12-10 13:06:59
+update_start: 1796908019852
+update_end: 1796908202442
+update_duration: 182.6
+update_count: 100183
+update_percentError: 0.00
+update_error: 0
+update_updatefile_name: "Update File"
+update_updatefile_avg: 56.7
+update_updatefile_std: 10
+update_updatefile_min: 18
+update_updatefile_p50: 56
+update_updatefile_p95: 72
+update_updatefile_max: 461
+update_updatefile_rps: 548.7
+
+updateasync_avg: 23388.0
+updateasync_duration: 23.8
+updateasync_count: 1
+updateasync_percentError: 0.00
+updateasync_error: 0
+
+crud_avg: 27.4
+crud_rps: 1136.0
+crud_std: 24
+crud_min: 4
+crud_p50: 26
+crud_p95: 45
+crud_max: 2517
+crud_user: 32
+crud_date: 2026-12-10 13:20:48
+crud_start: 1796908848684
+crud_end: 1796908970973
+crud_duration: 122.3
+crud_count: 138924
+crud_percentError: 0.01
+crud_error: 7
+crud_getfile_name: "Get File"
+crud_getfile_avg: 14.8
+crud_getfile_std: 13
+crud_getfile_min: 4
+crud_getfile_p50: 14
+crud_getfile_p95: 21
+crud_getfile_max: 1987
+crud_getfile_rps: 283.9
+crud_createfile_name: "Create File"
+crud_createfile_avg: 26.2
+crud_createfile_std: 15
+crud_createfile_min: 11
+crud_createfile_p50: 25
+crud_createfile_p95: 35
+crud_createfile_max: 1990
+crud_createfile_rps: 284.1
+crud_updatefile_name: "Update File"
+crud_updatefile_avg: 27.8
+crud_updatefile_std: 25
+crud_updatefile_min: 12
+crud_updatefile_p50: 27
+crud_updatefile_p95: 37
+crud_updatefile_max: 2487
+crud_updatefile_rps: 283.9
+crud_deletefile_name: "Delete File"
+crud_deletefile_avg: 40.8
+crud_deletefile_std: 31
+crud_deletefile_min: 22
+crud_deletefile_p50: 39
+crud_deletefile_p95: 51
+crud_deletefile_max: 2517
+crud_deletefile_rps: 284.1
+
+crudasync_avg: 38281.0
+crudasync_duration: 38.7
+crudasync_count: 1
+crudasync_percentError: 0.00
+crudasync_error: 0
+crudasync_end: 1796909028942
+
+reindex_avg: 38363.0
+reindex_rps: 0.0
+reindex_user: 1
+reindex_date: 2026-12-10 13:23:58
+reindex_start: 1796909038373
+reindex_end: 1796909153895
+reindex_duration: 115.5
+reindex_count: 3
+reindex_percentError: 0.00
+reindex_error: 0
+reindex_getreindexstatus_name: "Get Reindex Status"
+reindex_getreindexstatus_avg: 23.0
+reindex_getreindexstatus_std: 0
+reindex_getreindexstatus_rps: 0.0
+reindex_getreindexstatus_end: 1796909153895
+reindex_submitreindex_name: "Submit Reindex"
+reindex_submitreindex_avg: 871.0
+reindex_submitreindex_std: 0
+reindex_submitreindex_rps: 0.0
+reindex_submitreindex_end: 1796909039606
+reindex_reindex_name: "Reindex"
+reindex_reindex_avg: 114195.0
+reindex_reindex_std: 0
+reindex_reindex_rps: 0.0
+reindex_reindex_end: 1796909153861
+
+cleanup_avg: 754.2
+cleanup_rps: 1.3
+cleanup_user: 1
+cleanup_date: 2026-12-10 13:26:04
+cleanup_start: 1796909164071
+cleanup_end: 1796909544717
+cleanup_duration: 380.6
+cleanup_count: 503
+cleanup_percentError: 0.00
+cleanup_error: 0
+cleanup_deletegroup_name: "Delete group"
+cleanup_deletegroup_avg: 27.0
+cleanup_deletegroup_std: 0
+cleanup_deletegroup_rps: 0.0
+cleanup_deletegroup_end: 1796909544717
+cleanup_deleteuser_name: "Delete user"
+cleanup_deleteuser_avg: 28.1
+cleanup_deleteuser_std: 10
+cleanup_deleteuser_rps: 1.3
+cleanup_deleteuser_end: 1796909544689
+cleanup_permanentlydeletefolder_name: "Permanently delete folder"
+cleanup_permanentlydeletefolder_avg: 7520.0
+cleanup_permanentlydeletefolder_std: 0
+cleanup_permanentlydeletefolder_rps: 0.0
+cleanup_permanentlydeletefolder_end: 1796909172081
+cleanup_waitforasync_name: "Wait For Async"
+cleanup_waitforasync_avg: 357739.0
+cleanup_waitforasync_std: 0
+cleanup_waitforasync_rps: 0.0
+cleanup_waitforasync_end: 1796909529836
+
+fullgc_avg: 138199.5
+fullgc_rps: 0.0
+fullgc_user: 1
+fullgc_date: 2026-12-10 13:32:33
+fullgc_start: 1796909553891
+fullgc_end: 1796910383780
+fullgc_duration: 829.9
+fullgc_count: 6
+fullgc_percentError: 0.00
+fullgc_error: 0
+fullgc_getversionfullgcstatus_name: "Get Version Full GC Status"
+fullgc_getversionfullgcstatus_avg: 11.0
+fullgc_getversionfullgcstatus_std: 0
+fullgc_getversionfullgcstatus_rps: 0.0
+fullgc_getversionfullgcstatus_end: 1796910220106
+fullgc_getbinaryfullgcstatus_name: "Get Binary Full GC Status"
+fullgc_getbinaryfullgcstatus_avg: 12.0
+fullgc_getbinaryfullgcstatus_std: 0
+fullgc_getbinaryfullgcstatus_rps: 0.0
+fullgc_getbinaryfullgcstatus_end: 1796910383780
+fullgc_submitbinaryfullgc_name: "Submit Binary Full GC"
+fullgc_submitbinaryfullgc_avg: 40.0
+fullgc_submitbinaryfullgc_std: 0
+fullgc_submitbinaryfullgc_rps: 0.0
+fullgc_submitbinaryfullgc_end: 1796910220284
+fullgc_submitversionfullgc_name: "Submit Version Full GC"
+fullgc_submitversionfullgc_avg: 153.0
+fullgc_submitversionfullgc_std: 0
+fullgc_submitversionfullgc_rps: 0.0
+fullgc_submitversionfullgc_end: 1796909554517
+fullgc_binaryfullgc_name: "Binary Full GC"
+fullgc_binaryfullgc_avg: 163479.0
+fullgc_binaryfullgc_std: 0
+fullgc_binaryfullgc_rps: 0.0
+fullgc_binaryfullgc_end: 1796910383766
+fullgc_versionfullgc_name: "Version Full GC"
+fullgc_versionfullgc_avg: 665502.0
+fullgc_versionfullgc_std: 0
+fullgc_versionfullgc_rps: 0.0
+fullgc_versionfullgc_end: 1796910220086
+
+build_number: platform-1602
+service: benchmark-1602
+docker_image: docker-private.packages.nuxeo.com/nuxeo/nuxeo-benchmark:2023.58.18
+build_url: "https://jenkins.platform.dev.nuxeo.com/job/nuxeo/job/lts/job/nuxeo-benchmark/1602/"
+job_name: "nuxeo/lts/nuxeo-benchmark"
+dbprofile: "mongodb"
+bench_suite: "Nuxeo LTS 2023.58"
+nuxeonodes: 2
+esnodes: 1
+classifier: "versitygw"
+distribution: "2023.58.18"
+default_category: "milestone"
+kafka: true
+versitygw: true
+import_docs: 100000
+benchmark_duration: 3600
+reindex_docs: 381954
+versions_total: 166733
+versions_retained: 44
+
+binaries_total: 12706
+binaries_retained: 0
+
+import_dps: 488.0
+reindex_dps: 3344.8
